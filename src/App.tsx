@@ -183,9 +183,9 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0A0B0E] text-[#F4F4F5]">
+    <div className="min-h-screen bg-[#0A0B0E] text-[#F4F4F5] pb-20 md:pb-0">
       {/* Top Bar: 3-zone contract */}
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0A0B0E]/90 backdrop-blur-md">
+      <header className="md:sticky md:top-0 z-40 border-b border-white/10 bg-[#0A0B0E]/90 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-5 sm:px-8">
           <a
             href="#inicio"
@@ -226,7 +226,7 @@ export default function App() {
 
           <a
             href="#pacotes"
-            className="inline-flex items-center gap-2 rounded-lg bg-[#D4A843] px-4 py-2 text-xs font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+            className="hidden md:inline-flex items-center gap-2 rounded-lg bg-[#D4A843] px-4 py-2 text-xs font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
           >
             Escolher Pacote
             <ArrowRight className="size-3.5" aria-hidden="true" />
@@ -802,6 +802,17 @@ export default function App() {
           </a>
         </div>
       </footer>
+
+      {/* Mobile fixed bottom CTA bar */}
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#0A0B0E]/95 px-4 py-2.5 backdrop-blur-md md:hidden">
+        <a
+          href="#pacotes"
+          className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#D4A843] px-5 py-2.5 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+        >
+          Escolher Pacote
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </a>
+      </div>
 
       <CheckoutModal
         packageId={modalPackage}
