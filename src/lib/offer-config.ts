@@ -86,6 +86,12 @@ export const ESSENTIAL_FEATURES: PackageFeature[] = [
     detail:
       "Explicação prática passo a passo para usares a calculadora sem errar na precificação.",
   },
+  {
+    id: "previsao-lucro-10-produtos",
+    label: "Cálculo de previsão de lucro dos primeiros 10 produtos",
+    detail:
+      "Projeção detalhada de investimento, custos e lucro estimado dos 10 primeiros produtos para tomares decisões seguras.",
+  },
 ];
 
 export const PREMIUM_EXTRAS: PackageFeature[] = [

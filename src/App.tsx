@@ -58,9 +58,9 @@ const problemItems = [
 const benefits = [
   {
     icon: Calculator,
-    title: "Calculadora de lucros + Aula prática",
+    title: "Calculadora, aula e previsão de lucro",
     description:
-      "Ferramenta incluída nos dois pacotes com aula passo a passo ensinando como calcular custos, frete e margem antes de comprar.",
+      "Nos dois pacotes: calculadora de lucros, aula ensinando como fazer os cálculos e previsão de lucro dos primeiros 10 produtos.",
     span: "md:col-span-3",
     premiumOnly: false,
   },
@@ -102,12 +102,12 @@ const questions = [
   {
     question: "O que recebo no Guia Essencial e no Pacote Premium?",
     answer:
-      "O Guia Essencial (5.700 Kz) inclui o eBook com 10 produtos validados, o guia de transportadoras aéreas e marítimas, a ferramenta calculadora de lucros e a aula ensinando como fazer os cálculos. O Pacote Premium (12.200 Kz) inclui tudo isso mais de 20 produtos validados e vídeos prontos para anunciar.",
+      "O Guia Essencial (5.700 Kz) inclui o eBook com 10 produtos validados, o guia de transportadoras aéreas e marítimas, a ferramenta calculadora de lucros, a aula ensinando como fazer os cálculos e o cálculo de previsão de lucro dos primeiros 10 produtos. O Pacote Premium (12.200 Kz) inclui tudo isso mais de 20 produtos validados e vídeos prontos para anunciar.",
   },
   {
-    question: "A calculadora de lucros e a aula estão incluídas nos dois pacotes?",
+    question: "A calculadora, a aula e a previsão de lucro estão nos dois pacotes?",
     answer:
-      "Sim. Tanto o Guia Essencial como o Pacote Premium incluem a ferramenta calculadora de lucros e a aula prática ensinando como fazer todos os cálculos passo a passo.",
+      "Sim. Tanto o Guia Essencial como o Pacote Premium incluem a ferramenta calculadora de lucros, a aula prática de cálculos e o cálculo de previsão de lucro dos primeiros 10 produtos.",
   },
   {
     question: "Qual é a diferença principal do Pacote Premium?",
@@ -273,20 +273,11 @@ export default function App() {
 
             <div className="mt-9 hidden flex-wrap items-center gap-4 lg:flex">
               <a
-                href={getHotmartCheckoutUrl("premium")}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackInitiateCheckout("premium")}
+                href="#pacotes"
                 className="inline-flex min-h-12 items-center gap-2.5 rounded-lg bg-[#D4A843] px-6 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
               >
-                Garantir Pacote Premium · {PACKAGE_OFFERS.premium.priceDisplay}
+                Comprar Pacote
                 <ArrowRight className="size-4" aria-hidden="true" />
-              </a>
-              <a
-                href="#pacotes"
-                className="inline-flex min-h-12 items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-white/5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
-              >
-                Comparar os dois pacotes
               </a>
             </div>
           </div>
@@ -320,16 +311,6 @@ export default function App() {
               </div>
 
               <div className="flex flex-col gap-2.5 pt-1">
-                <a
-                  href={getHotmartCheckoutUrl("premium")}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => trackInitiateCheckout("premium")}
-                  className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-[#D4A843] px-5 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
-                >
-                  Comprar Premium · {PACKAGE_OFFERS.premium.priceDisplay}
-                  <ArrowRight className="size-4" aria-hidden="true" />
-                </a>
                 <a
                   href="#pacotes"
                   className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-semibold text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-white/5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
@@ -414,7 +395,7 @@ export default function App() {
                   Um guia, dois níveis de apoio
                 </p>
                 <p className="mt-1.5 text-sm leading-relaxed text-[#A1A6B3]">
-                  Os dois pacotes incluem transportadoras, calculadora de lucros e aula de cálculos. No <strong className="text-[#F4F4F5]">Essencial</strong> levas 10 produtos; no <strong className="text-[#D4A843]">Premium</strong> levas mais de 20 produtos e vídeos prontos para anunciar.
+                  Os dois pacotes incluem transportadoras, calculadora de lucros, aula de cálculos e previsão de lucro dos primeiros 10 produtos. No <strong className="text-[#F4F4F5]">Essencial</strong> levas 10 produtos; no <strong className="text-[#D4A843]">Premium</strong> levas mais de 20 produtos e vídeos prontos para anunciar.
                 </p>
               </div>
 
