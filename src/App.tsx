@@ -252,11 +252,11 @@ export default function App() {
               <span className="text-[#D4A843]">minerar produtos</span>: importa da China o que já vende em Angola
             </h1>
 
-            <p className="mt-4 sm:mt-5 max-w-xl text-sm leading-relaxed text-[#A1A6B3] sm:text-lg">
+            <p className="mt-5 hidden max-w-xl text-base leading-relaxed text-[#A1A6B3] sm:text-lg lg:block">
               Esquece as semanas cansativas de pesquisa às escuras. Acede a produtos físicos já validados, guia de transportadoras aéreas e marítimas, calculadora de lucros e aula prática para começares sem desperdiçar capital.
             </p>
 
-            <div className="mt-5 sm:mt-7 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs sm:text-sm text-[#F4F4F5]">
+            <div className="mt-7 hidden flex-wrap items-center gap-x-6 gap-y-3 text-sm text-[#F4F4F5] lg:flex">
               <span className="inline-flex items-center gap-2">
                 <BadgeCheck className="size-4 text-[#D4A843]" aria-hidden="true" />
                 Produtos já minerados e validados
@@ -273,17 +273,20 @@ export default function App() {
 
             <div className="mt-9 hidden flex-wrap items-center gap-4 lg:flex">
               <a
-                href="#pacotes"
+                href={getHotmartCheckoutUrl("premium")}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackInitiateCheckout("premium")}
                 className="inline-flex min-h-12 items-center gap-2.5 rounded-lg bg-[#D4A843] px-6 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
               >
-                Escolher o meu pacote
+                Garantir Pacote Premium · {PACKAGE_OFFERS.premium.priceDisplay}
                 <ArrowRight className="size-4" aria-hidden="true" />
               </a>
               <a
-                href="#ebook"
+                href="#pacotes"
                 className="inline-flex min-h-12 items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-white/5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
               >
-                Explorar o conteúdo
+                Comparar os dois pacotes
               </a>
             </div>
           </div>
@@ -295,21 +298,45 @@ export default function App() {
               <span>Edição digital · Consulta imediata após compra</span>
             </div>
 
-            {/* Mobile CTA positioned right below the book cover */}
-            <div className="mt-6 flex w-full flex-col gap-3 sm:max-w-sm lg:hidden">
-              <a
-                href="#pacotes"
-                className="inline-flex min-h-12 w-full items-center justify-center gap-2.5 rounded-lg bg-[#D4A843] px-6 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
-              >
-                Escolher o meu pacote
-                <ArrowRight className="size-4" aria-hidden="true" />
-              </a>
-              <a
-                href="#ebook"
-                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-semibold text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-white/5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
-              >
-                Explorar o conteúdo
-              </a>
+            {/* Mobile copy & fast checkout positioned right below the book cover */}
+            <div className="mt-5 w-full space-y-4 sm:max-w-md lg:hidden">
+              <p className="text-sm leading-relaxed text-[#A1A6B3]">
+                Esquece as semanas cansativas de pesquisa às escuras. Acede a produtos físicos já validados, guia de transportadoras aéreas e marítimas, calculadora de lucros e aula prática para começares sem desperdiçar capital.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#F4F4F5]">
+                <span className="inline-flex items-center gap-2">
+                  <BadgeCheck className="size-4 text-[#D4A843]" aria-hidden="true" />
+                  Produtos já minerados e validados
+                </span>
+                <span className="inline-flex items-center gap-2">
+                  <Globe2 className="size-4 text-[#D4A843]" aria-hidden="true" />
+                  Rotas China → Angola
+                </span>
+                <span className="inline-flex items-center gap-2">
+                  <ShoppingBag className="size-4 text-[#D4A843]" aria-hidden="true" />
+                  Calculadora + aula de margem
+                </span>
+              </div>
+
+              <div className="flex flex-col gap-2.5 pt-1">
+                <a
+                  href={getHotmartCheckoutUrl("premium")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackInitiateCheckout("premium")}
+                  className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-[#D4A843] px-5 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+                >
+                  Comprar Premium · {PACKAGE_OFFERS.premium.priceDisplay}
+                  <ArrowRight className="size-4" aria-hidden="true" />
+                </a>
+                <a
+                  href="#pacotes"
+                  className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-semibold text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-white/5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+                >
+                  Ver e comparar os 2 pacotes
+                </a>
+              </div>
             </div>
           </div>
         </section>
@@ -803,15 +830,27 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Mobile fixed bottom CTA bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#0A0B0E]/95 px-4 py-2.5 backdrop-blur-md md:hidden">
-        <a
-          href="#pacotes"
-          className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#D4A843] px-5 py-2.5 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
-        >
-          Escolher Pacote
-          <ArrowRight className="size-4" aria-hidden="true" />
-        </a>
+      {/* Mobile fixed bottom 1-tap checkout bar */}
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#0A0B0E]/95 px-3 py-2.5 backdrop-blur-md md:hidden">
+        <div className="mx-auto flex max-w-md items-center gap-2">
+          <button
+            type="button"
+            onClick={() => handleCheckout("essential")}
+            className="inline-flex min-h-11 flex-1 items-center justify-center rounded-lg border border-white/20 bg-white/5 px-3 py-2.5 text-xs font-bold text-[#F4F4F5] transition-colors hover:bg-white/10 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+          >
+            Essencial {PACKAGE_OFFERS.essential.priceDisplay}
+          </button>
+          <a
+            href={getHotmartCheckoutUrl("premium")}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => trackInitiateCheckout("premium")}
+            className="inline-flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-lg bg-[#D4A843] px-3 py-2.5 text-xs font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+          >
+            Premium {PACKAGE_OFFERS.premium.priceDisplay}
+            <ArrowRight className="size-3.5 shrink-0" aria-hidden="true" />
+          </a>
+        </div>
       </div>
 
       <CheckoutModal
