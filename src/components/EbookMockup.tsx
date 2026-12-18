@@ -6,7 +6,7 @@ export function EbookMockup({ compact = false }: { compact?: boolean }) {
     <div className="ebook-perspective flex items-center justify-center py-4 select-none">
       <div
         className={`ebook-volume relative ${
-          compact ? "w-[230px] sm:w-[260px]" : "w-[270px] sm:w-[320px]"
+          compact ? "w-[200px] sm:w-[250px]" : "w-[210px] sm:w-[275px] lg:w-[310px]"
         } aspect-[2/3] rounded-r-md bg-[#111319] border border-[#D4A843]/45 shadow-[0_32px_64px_-16px_rgba(0,0,0,0.85)]`}
       >
         <span className="ebook-spine" aria-hidden="true" />

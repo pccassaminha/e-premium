@@ -238,7 +238,7 @@ export default function App() {
         {/* Hero */}
         <section
           id="inicio"
-          className="mx-auto grid max-w-6xl items-center gap-12 px-5 pt-14 pb-16 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:pt-20 lg:pb-24"
+          className="mx-auto grid max-w-6xl items-center gap-7 px-5 pt-8 pb-14 sm:px-8 sm:pt-14 sm:pb-16 lg:grid-cols-12 lg:gap-10 lg:pt-20 lg:pb-24"
         >
           <div className="lg:col-span-7">
             <div className="flex items-center gap-2.5 text-xs font-medium text-[#D4A843]">
@@ -247,16 +247,16 @@ export default function App() {
               <span className="text-[#A1A6B3]">Importação China para Angola</span>
             </div>
 
-            <h1 className="mt-4 font-display text-4xl font-bold leading-[1.08] tracking-tight text-[#F4F4F5] sm:text-5xl lg:text-[3.35rem]">
+            <h1 className="mt-3 sm:mt-4 font-display text-3xl font-bold leading-[1.08] tracking-tight text-[#F4F4F5] sm:text-5xl lg:text-[3.35rem]">
               Para de perder tempo a{" "}
               <span className="text-[#D4A843]">minerar produtos</span>: importa da China o que já vende em Angola
             </h1>
 
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#A1A6B3] sm:text-lg">
+            <p className="mt-4 sm:mt-5 max-w-xl text-sm leading-relaxed text-[#A1A6B3] sm:text-lg">
               Esquece as semanas cansativas de pesquisa às escuras. Acede a produtos físicos já validados, guia de transportadoras aéreas e marítimas, calculadora de lucros e aula prática para começares sem desperdiçar capital.
             </p>
 
-            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-[#F4F4F5]">
+            <div className="mt-5 sm:mt-7 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs sm:text-sm text-[#F4F4F5]">
               <span className="inline-flex items-center gap-2">
                 <BadgeCheck className="size-4 text-[#D4A843]" aria-hidden="true" />
                 Produtos já minerados e validados
@@ -271,12 +271,12 @@ export default function App() {
               </span>
             </div>
 
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div className="mt-9 hidden flex-wrap items-center gap-4 lg:flex">
               <a
                 href="#pacotes"
                 className="inline-flex min-h-12 items-center gap-2.5 rounded-lg bg-[#D4A843] px-6 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
               >
-                Quero escolher o meu pacote
+                Escolher o meu pacote
                 <ArrowRight className="size-4" aria-hidden="true" />
               </a>
               <a
@@ -290,9 +290,26 @@ export default function App() {
 
           <div className="lg:col-span-5 flex flex-col items-center">
             <EbookMockup />
-            <div className="mt-4 flex items-center gap-2 text-xs text-[#A1A6B3]">
+            <div className="mt-3 flex items-center gap-2 text-xs text-[#A1A6B3]">
               <BookOpen className="size-3.5 text-[#D4A843]" aria-hidden="true" />
               <span>Edição digital · Consulta imediata após compra</span>
+            </div>
+
+            {/* Mobile CTA positioned right below the book cover */}
+            <div className="mt-6 flex w-full flex-col gap-3 sm:max-w-sm lg:hidden">
+              <a
+                href="#pacotes"
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2.5 rounded-lg bg-[#D4A843] px-6 py-3 text-sm font-bold text-[#0A0B0E] transition-colors hover:bg-[#E5BC5B] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+              >
+                Escolher o meu pacote
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+              <a
+                href="#ebook"
+                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-semibold text-[#F4F4F5] transition-colors hover:border-white/30 hover:bg-white/5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D4A843]"
+              >
+                Explorar o conteúdo
+              </a>
             </div>
           </div>
         </section>
@@ -453,10 +470,10 @@ export default function App() {
                     onClick={() => handleSelectPackage(pkgId)}
                     className={`flex flex-col justify-between rounded-xl border p-6 sm:p-8 transition-colors ${
                       isPremium
-                        ? "border-[#D4A843]/60 bg-[#12141A]"
+                        ? "order-1 lg:order-2 border-[#D4A843]/60 bg-[#12141A]"
                         : isSelected
-                          ? "border-white/30 bg-[#12141A]"
-                          : "border-white/10 bg-[#0E1015] hover:border-white/20"
+                          ? "order-2 lg:order-1 border-white/30 bg-[#12141A]"
+                          : "order-2 lg:order-1 border-white/10 bg-[#0E1015] hover:border-white/20"
                     }`}
                   >
                     <div>
