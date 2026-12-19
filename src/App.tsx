@@ -525,43 +525,60 @@ export default function App() {
                         </div>
                       </div>
 
-                      <div className="mt-6 space-y-4">
-                        <div>
-                          <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#A1A6B3]">
-                            {isPremium
-                              ? "Inclui tudo do Pacote Essencial"
-                              : "Conteúdo incluído"}
-                          </p>
-                          <ul className="mt-3 space-y-3">
-                            {ESSENTIAL_FEATURES.map((feat) => (
-                              <li
-                                key={feat.id}
-                                className="flex items-start gap-3 text-sm"
-                              >
+                      <div className="mt-6 space-y-5">
+                        {isPremium ? (
+                          <>
+                            <div className="rounded-lg border border-white/10 bg-[#0A0B0E]/70 p-4">
+                              <div className="flex items-start gap-3">
                                 <Check
                                   className="mt-0.5 size-4 shrink-0 text-[#D4A843]"
                                   aria-hidden="true"
                                 />
                                 <div>
-                                  <span className="font-medium text-[#F4F4F5]">
-                                    {feat.label}
-                                  </span>
-                                  <p className="mt-0.5 text-xs leading-relaxed text-[#A1A6B3]">
-                                    {feat.detail}
+                                  <p className="text-sm font-semibold text-[#F4F4F5]">
+                                    Inclui tudo do Guia Essencial
+                                  </p>
+                                  <p className="mt-1 text-xs leading-relaxed text-[#A1A6B3]">
+                                    Transportadoras aéreas e marítimas, calculadora de lucros, aula de cálculos e previsão de lucro dos primeiros 10 produtos.
                                   </p>
                                 </div>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
+                              </div>
+                            </div>
 
-                        {isPremium && (
-                          <div className="border-t border-white/10 pt-5">
-                            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#D4A843]">
-                              Exclusivos do Pacote Premium
+                            <div>
+                              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#D4A843]">
+                                Exclusivos do Pacote Premium
+                              </p>
+                              <ul className="mt-3 space-y-3.5">
+                                {PREMIUM_EXTRAS.map((feat) => (
+                                  <li
+                                    key={feat.id}
+                                    className="flex items-start gap-3 text-sm"
+                                  >
+                                    <Check
+                                      className="mt-0.5 size-4 shrink-0 text-[#D4A843]"
+                                      aria-hidden="true"
+                                    />
+                                    <div>
+                                      <span className="font-semibold text-[#F4F4F5]">
+                                        {feat.label}
+                                      </span>
+                                      <p className="mt-0.5 text-xs leading-relaxed text-[#A1A6B3]">
+                                        {feat.detail}
+                                      </p>
+                                    </div>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          </>
+                        ) : (
+                          <div>
+                            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#A1A6B3]">
+                              Conteúdo incluído
                             </p>
                             <ul className="mt-3 space-y-3">
-                              {PREMIUM_EXTRAS.map((feat) => (
+                              {ESSENTIAL_FEATURES.map((feat) => (
                                 <li
                                   key={feat.id}
                                   className="flex items-start gap-3 text-sm"
