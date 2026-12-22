@@ -102,7 +102,7 @@ const questions = [
   {
     question: "O que recebo no Guia Essencial e no Pacote Premium?",
     answer:
-      "O Guia Essencial (5.700 Kz) inclui o eBook com 10 produtos validados, o guia de transportadoras aéreas e marítimas, a ferramenta calculadora de lucros, a aula ensinando como fazer os cálculos e o cálculo de previsão de lucro dos primeiros 10 produtos. O Pacote Premium (12.200 Kz) inclui tudo isso mais de 20 produtos validados e vídeos prontos para anunciar.",
+      "O Guia Essencial (2.500 Kz) inclui o eBook com 10 produtos validados, o guia de transportadoras aéreas e marítimas, a ferramenta calculadora de lucros, a aula ensinando como fazer os cálculos e o cálculo de previsão de lucro dos primeiros 10 produtos. O Pacote Premium (3.500 Kz) inclui tudo isso mais de 20 produtos validados e vídeos prontos para anunciar.",
   },
   {
     question: "A calculadora, a aula e a previsão de lucro estão nos dois pacotes?",
@@ -112,7 +112,7 @@ const questions = [
   {
     question: "Qual é a diferença principal do Pacote Premium?",
     answer:
-      "Além de todo o conteúdo do Guia Essencial, o Pacote Premium entrega mais de 20 produtos validados e vídeos prontos para anunciar, por apenas mais 6.500 Kz.",
+      "Além de todo o conteúdo do Guia Essencial, o Pacote Premium entrega mais de 20 produtos validados e vídeos prontos para anunciar, por apenas mais 1.000 Kz.",
   },
   {
     question: "O material é 100% digital?",
@@ -167,7 +167,7 @@ export default function App() {
   const handleCheckout = (packageId: PackageId) => {
     setSelectedPackage(packageId);
 
-    // Clicking Essential always opens the +6.500 Kz upgrade pop-up first
+    // Clicking Essential always opens the +1.000 Kz upgrade pop-up first
     if (packageId === "essential") {
       setModalPackage("essential");
       return;
@@ -459,7 +459,7 @@ export default function App() {
                   O teu atalho pronto hoje
                 </p>
                 <p className="mt-1 font-mono text-base font-bold text-[#F4F4F5] tabular-nums">
-                  A partir de 5.700 Kz · Premium 12.200 Kz
+                  A partir de 2.500 Kz · Premium 3.500 Kz
                 </p>
               </div>
             </div>

@@ -22,7 +22,7 @@ export interface PackageOffer {
   ctaLabel: string;
 }
 
-export const UPGRADE_DIFFERENCE_DISPLAY = "6.500 Kz";
+export const UPGRADE_DIFFERENCE_DISPLAY = "1.000 Kz";
 
 /**
  * Links oficiais de checkout configurados para os dois pacotes.
@@ -34,10 +34,10 @@ export const PACKAGE_OFFERS: Record<PackageId, PackageOffer> = {
     subtitle: "Base completa para começar",
     description:
       "Inclui o guia inicial com 10 produtos validados, transportadoras, calculadora de lucros e aula prática de cálculos.",
-    compareAtPrice: "11.400 Kz",
-    priceDisplay: "5.700 Kz",
-    savingsLabel: "Poupas 5.700 Kz hoje",
-    numericPrice: 5700,
+    compareAtPrice: "5.000 Kz",
+    priceDisplay: "2.500 Kz",
+    savingsLabel: "Poupas 2.500 Kz (50% OFF)",
+    numericPrice: 2500,
     currency: "AOA",
     priceNote: "Pagamento único · Acesso digital",
     hotmartUrl: "https://pay.zukanipay.com/escencial-e-book-produtos-validados",
@@ -50,12 +50,12 @@ export const PACKAGE_OFFERS: Record<PackageId, PackageOffer> = {
     description:
       "Tudo do Guia Essencial, elevado para mais de 20 produtos validados e vídeos prontos para anunciar.",
     badgeText: "Mais completo",
-    compareAtPrice: "26.500 Kz",
-    priceDisplay: "12.200 Kz",
-    savingsLabel: "Poupas 14.300 Kz (54% OFF)",
-    numericPrice: 12200,
+    compareAtPrice: "10.000 Kz",
+    priceDisplay: "3.500 Kz",
+    savingsLabel: "Poupas 6.500 Kz (65% OFF)",
+    numericPrice: 3500,
     currency: "AOA",
-    priceNote: "Pagamento único · +6.500 Kz sobre o Essencial",
+    priceNote: "Pagamento único · +1.000 Kz sobre o Essencial",
     hotmartUrl: "https://pay.zukanipay.com/premium-e-book-produtos-validados",
     ctaLabel: "Garantir Pacote Premium",
   },
